@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Device Status</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Device Status Monitor</h1>
+        
+        <div class="controls">
+            <label>Select Company:</label>
+            <select id="companySelect">
+                <option value="">Choose Company</option>
+            </select>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="online">Online</button>
+                <button class="filter-btn" data-filter="offline">Offline</button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading">Loading...</div>
+        
+        <div id="devicesContainer" class="devices-container"></div>
+
+        <div class="last-update">Last update Time: <span id="updateTime">-</span></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
